@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Chef Estudiante: Aventura Culinaria",
+  "description": "Un juego interactivo de gastronomía donde los estudiantes aprenden a cocinar siguiendo recetas, seleccionando ingredientes y completando los pasos de cocción. Potenciado por la API de Gemini para generar desafíos culinarios dinámicos.",
+  "requestFramePermissions": []
+}
